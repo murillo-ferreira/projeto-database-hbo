@@ -33,7 +33,7 @@ BEGIN
             EXEC sp_executesql @sql;
             INSERT INTO dbo.maintenance_log
         VALUES
-            ('Index Maint', GETDATE(), 'SUCCESS', @indexName + ' processado.');
+            ('Index Maint', GETDATE(), 'SUCCESS', @indexName + ' processed.');
         END TRY
         BEGIN CATCH
             INSERT INTO dbo.maintenance_log
@@ -52,7 +52,7 @@ BEGIN
     UPDATE STATISTICS dbo.subscriptions WITH FULLSCAN;
     INSERT INTO dbo.maintenance_log
     VALUES
-        ('Stats Update', GETDATE(), 'SUCCESS', 'Estatísticas de subscriptions atualizadas.');
+        ('Stats Update', GETDATE(), 'SUCCESS', 'Subscriptions statistics updated.');
 END TRY
 BEGIN CATCH
     INSERT INTO dbo.maintenance_log
