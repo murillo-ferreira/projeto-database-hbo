@@ -35,4 +35,6 @@ def fake_user_generator(quantity: int) -> list:
         }
         users_list.append(user)
 
+    users_list.sort(key=lambda x: x["date_created"])
+
     return users_list
