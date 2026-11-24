@@ -27,4 +27,6 @@ GRANT SELECT ON OBJECT::dbo.vw_dim_titles TO analytics_viewer_role;
 GRANT SELECT ON OBJECT::dbo.vw_dim_users TO analytics_viewer_role;
 GRANT SELECT ON OBJECT::dbo.vw_fact_subscriptions TO analytics_viewer_role;
 GRANT SELECT ON OBJECT::dbo.vw_fact_watch_history TO analytics_viewer_role;
+GRANT SELECT
+    ON OBJECT::dbo.vw_dim_plans TO analytics_viewer_role;
 GRANT SELECT ON OBJECT::dbo.dates TO analytics_viewer_role;
